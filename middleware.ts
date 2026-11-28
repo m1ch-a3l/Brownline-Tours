@@ -1,3 +1,4 @@
+/*
 import { NextResponse } from 'next/server';
 
 export function middleware() {
@@ -11,4 +12,4 @@ export function middleware() {
 
 export const config = {
   matcher: '/:path*',
-};
+};  */
